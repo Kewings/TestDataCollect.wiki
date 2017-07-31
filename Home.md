@@ -1,6 +1,6 @@
 Welcome to the TestDataCollect wiki!
 
-### navigation
+### Navigation
 ![](http://mygit2017.oss-cn-shanghai.aliyuncs.com/TestDataCollect/navigation.jpg)
 
 ### Add Projects
